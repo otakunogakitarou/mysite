@@ -1,0 +1,8 @@
+django>=5.2
+djangorestframework>=3.17
+django-filter>=25.2
+factory-boy>=3.3
+coverage>=7.0
+pytest>=9.0
+pytest-django>=4.12
+pytest-cov>=7.0

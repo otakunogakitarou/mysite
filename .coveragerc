@@ -1,0 +1,13 @@
+[run]
+source = accounting
+omit =
+    accounting/tests/*
+    accounting/migrations/*
+    accounting/apps.py
+
+[report]
+show_missing = true
+skip_covered = false
+
+[html]
+directory = htmlcov
